@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#173F34">
+<meta name="use-iframe" content="true">
+<meta name="html-box-height-mode" content="auto">
 <title>参军前，先把这几笔账算清</title>
 <meta name="description" content="写给正在考虑参军的你：女兵初选、近视手术时间、义务兵待遇、学费与优待金、学校保留学籍与复学、教官说法逐条核对。">
 <meta property="og:title" content="参军前，先把这几笔账算清">
@@ -180,6 +182,29 @@
   .float button:active{transform:scale(.96)}
   .toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,10px);background:#173F34;color:#FFFDF8;padding:9px 14px;border-radius:999px;font-size:12px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:130;white-space:nowrap}
   .toast.show{opacity:1;transform:translate(-50%,0)}
+  /* 手机阅读：整体字号上调一档 */
+  body{font-size:17px}
+  .lead{font-size:16px}
+  .eyebrow,.chip,.cover-note{font-size:12px}
+  .toc a{font-size:13px}
+  .kicker{font-size:11px}
+  .num{font-size:14px}
+  h3{font-size:17px}
+  .muted{font-size:14.5px}
+  .small{font-size:13px}
+  .callout{font-size:15px}
+  .step p{font-size:15px}
+  .t-item p{font-size:14.5px}
+  .claim .said{font-size:13px}
+  .claim .truth{font-size:15px}
+  .stat .label{font-size:11px}
+  .stat .value{font-size:27px}
+  .stat .note{font-size:12.5px}
+  details .detail-body{font-size:14.5px}
+  .check-item .check-text{font-size:15px}
+  .letter p{font-size:15.5px}
+  .sources a{font-size:13.5px}
+  .footer{font-size:12px}
   @media(min-width:768px){
     .cover{padding:88px 32px 68px}
     .cover-art{right:-30px;bottom:-90px;width:430px;height:430px;opacity:.55}
@@ -198,10 +223,13 @@
     *{transition:none!important}
   }
   @media print{
-    .toc,.float,.progress,.scroll-cue,.toast{display:none!important}
+    @page{size:A5;margin:9mm}
+    .toc,.float,.progress,.scroll-cue,.toast,.btn-row,.no-print{display:none!important}
     body{background:#fff}
     .cover{background:#173F34!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-    .section{break-inside:avoid;border-bottom:1px solid #ddd}
+    .section{break-inside:auto;border-bottom:1px solid #ddd}
+    .callout,.card,.stat,.claim,details,.letter,.check-item,.step,.t-item,.section-head{break-inside:avoid}
+    .section-head,h2{break-after:avoid}
     .card,.stat,.claim,details{box-shadow:none}
     .footer{padding-bottom:20px}
   }
@@ -508,7 +536,7 @@
       <span class="num">08</span>
       <div><p class="kicker">行动清单</p><h2>现在就能做的 6 件事</h2></div>
     </div>
-    <p class="small">勾选只保存在你自己的手机浏览器里，不会上传。可以边看边打勾。</p>
+    <p class="small no-print">勾选只保存在你自己的手机浏览器里，不会上传。可以边看边打勾。</p>
     <div class="checklist" id="checklist">
       <label class="check-item"><input type="checkbox" data-key="pause"><span class="check-text"><b>先暂停手术预约/交费。</b>如果已交定金，问清退费；不要被“现在不做就赶不上”催着走。</span></label>
       <label class="check-item"><input type="checkbox" data-key="eye"><span class="check-text"><b>去正规三甲眼科做术前检查。</b>问医生：适不适合激光？哪种？术后风险？如果只能 ICL，征兵不认。</span></label>
