@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#173F34">
+<title>给妹妹：参军前，先把这几笔账算清</title>
+<meta name="description" content="写给 2026 级大一女生：女兵初选、近视手术时间、义务兵待遇、学费与优待金、学校保留学籍与复学、教官说法逐条核对。">
+<meta property="og:title" content="给妹妹：参军前，先把这几笔账算清">
+<meta property="og:description" content="不是劝你别去，也不是劝你去。先把时间、门槛、钱、学校安排看清楚，再决定。">
+<meta property="og:type" content="article">
+<style>
+  :root{
+    --paper:#F6F1E7;
+    --card:#FFFDF8;
+    --ink:#1D2A24;
+    --muted:#66736B;
+    --green:#1F4A3A;
+    --green-2:#2E6250;
+    --terracotta:#B9522F;
+    --gold:#C99A3D;
+    --line:#E5DCCB;
+    --soft-green:#EAF2EC;
+    --soft-orange:#FBEEE6;
+    --soft-gold:#F8F0DB;
+    --shadow:0 8px 26px rgba(31,74,58,.06);
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.78;
+    letter-spacing:.01em;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:#F0C879;color:#173F34}
+  a{color:var(--green-2);text-decoration-thickness:1px;text-underline-offset:3px}
+  button{font-family:inherit}
+  .progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--terracotta),var(--gold));z-index:120;transition:width .08s linear;border-radius:0 2px 2px 0}
+  .cover{
+    position:relative;
+    overflow:hidden;
+    color:#F7F1E4;
+    background:
+      radial-gradient(120% 90% at 85% 10%,rgba(240,200,121,.18),transparent 55%),
+      radial-gradient(90% 70% at 0% 100%,rgba(185,82,47,.20),transparent 60%),
+      linear-gradient(155deg,#143A30 0%,#1C4638 52%,#2A5B48 100%);
+    padding:60px 22px 48px;
+  }
+  .cover::after{
+    content:"";
+    position:absolute;
+    right:-110px;top:-130px;
+    width:300px;height:300px;border-radius:50%;
+    border:1px solid rgba(240,200,121,.18);
+    box-shadow:0 0 0 28px rgba(240,200,121,.04),0 0 0 60px rgba(240,200,121,.025);
+    pointer-events:none;
+  }
+  .cover-inner{position:relative;z-index:2;max-width:680px;margin:0 auto}
+  .cover-art{position:absolute;right:-95px;bottom:-70px;width:320px;height:320px;opacity:.5;z-index:1;pointer-events:none}
+  .eyebrow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;font-size:11.5px;letter-spacing:.14em;color:#D8C7A6;text-transform:uppercase}
+  .eyebrow .dot{width:4px;height:4px;border-radius:50%;background:#E2B760;display:inline-block}
+  h1{
+    font-family:var(--serif);
+    font-size:clamp(34px,9vw,52px);
+    line-height:1.24;
+    font-weight:700;
+    letter-spacing:.02em;
+    margin:18px 0 14px;
+    text-wrap:balance;
+  }
+  h1 .accent{color:#F0C879;position:relative;white-space:nowrap}
+  h1 .accent::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:6px;background:rgba(240,200,121,.14);z-index:-1;border-radius:3px}
+  .lead{font-size:15px;line-height:1.85;color:#E7DECE;margin:0 0 22px;max-width:30em}
+  .meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+  .chip{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.055);font-size:11.5px;color:#EFE5D2;letter-spacing:.02em;white-space:nowrap}
+  .chip::before{content:"";width:4px;height:4px;border-radius:50%;background:#E2B760}
+  .cover-note{font-size:11.5px;color:#B7C8BC;letter-spacing:.04em}
+  .scroll-cue{display:inline-flex;align-items:center;gap:8px;margin-top:26px;color:#F0C879;text-decoration:none;font-size:12.5px;letter-spacing:.08em;border-bottom:1px solid rgba(240,200,121,.32);padding-bottom:4px}
+  .scroll-cue span{display:inline-block;animation:bob 1.8s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+  .toc{position:sticky;top:0;z-index:90;background:rgba(246,241,231,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .toc-inner{max-width:720px;margin:0 auto;display:flex;gap:3px;overflow-x:auto;padding:9px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .toc-inner::-webkit-scrollbar{display:none}
+  .toc a{flex:0 0 auto;white-space:nowrap;padding:6px 11px;border-radius:999px;color:var(--muted);font-size:12px;text-decoration:none;letter-spacing:.02em;transition:background .2s,color .2s}
+  .toc a.active{background:var(--green);color:#FFFDF8}
+  .wrap{max-width:680px;margin:0 auto;padding:0 18px}
+  .section{padding:44px 0 8px;border-bottom:1px dashed var(--line)}
+  .section:last-of-type{border-bottom:0}
+  .section-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:18px}
+  .num{flex:0 0 auto;font-family:Georgia,"Times New Roman",serif;font-size:13px;letter-spacing:.08em;color:var(--terracotta);padding-top:5px}
+  .kicker{margin:0 0 5px;font-size:10.5px;letter-spacing:.16em;color:var(--terracotta);font-weight:700;text-transform:uppercase}
+  h2{font-family:var(--serif);font-size:clamp(23px,5.8vw,31px);line-height:1.38;font-weight:700;letter-spacing:.01em;margin:0;text-wrap:balance}
+  h3{font-size:15.5px;line-height:1.55;margin:0 0 7px;letter-spacing:.01em}
+  p{margin:0 0 12px}
+  .muted{color:var(--muted);font-size:13px;line-height:1.75}
+  .small{font-size:12px;color:var(--muted);line-height:1.7}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:12px}
+  .two{grid-template-columns:1fr}
+  @media(min-width:640px){.two{grid-template-columns:1fr 1fr}}
+  .callout{border-radius:14px;padding:15px 16px 13px;margin:14px 0 18px;border:1px solid;font-size:14px;line-height:1.8}
+  .callout strong{font-weight:700}
+  .warning{background:var(--soft-orange);border-color:#EFD2C0;color:#5B2D1C}
+  .warning strong{color:#8F3A1D}
+  .green-box{background:var(--soft-green);border-color:#C9DED1;color:#213F33}
+  .green-box strong{color:#173F34}
+  .gold-box{background:var(--soft-gold);border-color:#EAD8AA;color:#4E3B14}
+  .gold-box strong{color:#765315}
+  .callout .label{display:inline-block;font-size:10.5px;letter-spacing:.12em;font-weight:700;margin-bottom:5px;opacity:.75}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0 16px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 13px;box-shadow:var(--shadow)}
+  .stat .label{display:block;font-size:10px;letter-spacing:.08em;color:var(--muted);line-height:1.5}
+  .stat .value{display:block;font-family:Georgia,"Times New Roman",serif;font-size:25px;line-height:1.25;color:var(--green);margin:4px 0 3px;letter-spacing:-.01em}
+  .stat .value .unit{font-family:var(--sans);font-size:11px;color:var(--muted);letter-spacing:0;margin-left:2px}
+  .stat .note{display:block;font-size:11.5px;line-height:1.6;color:var(--muted)}
+  .timeline{position:relative;margin:6px 0 0;padding-left:24px}
+  .timeline::before{content:"";position:absolute;left:6px;top:8px;bottom:10px;width:1px;background:linear-gradient(var(--green),var(--gold),var(--terracotta))}
+  .t-item{position:relative;margin:0 0 20px;padding:0 0 0 8px}
+  .t-item::before{content:"";position:absolute;left:-22px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:2px solid var(--green);box-shadow:0 0 0 3px var(--paper)}
+  .t-item.no::before{border-color:var(--terracotta)}
+  .t-item.maybe::before{border-color:var(--gold)}
+  .t-badge{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;padding:3px 8px;border-radius:999px;background:var(--soft-green);color:var(--green);margin-bottom:5px}
+  .t-item.no .t-badge{background:var(--soft-orange);color:var(--terracotta)}
+  .t-item.maybe .t-badge{background:var(--soft-gold);color:#805A17}
+  .t-item h3{font-size:16px;margin:0 0 3px}
+  .t-item p{font-size:13px;color:var(--muted);line-height:1.75;margin:0}
+  .t-item p b{color:var(--ink);font-weight:600}
+  .steps{margin:6px 0 0}
+  .step{display:flex;gap:12px;margin:0 0 16px}
+  .step .dot{flex:0 0 28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--green);color:#FFFDF8;font-size:12.5px;font-weight:700;margin-top:2px}
+  .step .body{flex:1;min-width:0}
+  .step h3{font-size:15.5px;margin:0 0 4px}
+  .step p{font-size:13.5px;line-height:1.8;color:var(--muted);margin:0}
+  .step p b{color:var(--ink);font-weight:600}
+  .claim{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px;margin:0 0 10px;box-shadow:var(--shadow)}
+  .claim .said{font-size:12px;color:var(--muted);margin:0 0 5px;line-height:1.65}
+  .claim .said b{color:var(--terracotta);font-weight:700}
+  .claim .truth{font-size:13.5px;line-height:1.8;margin:0}
+  .claim .truth b{color:var(--ink);font-weight:600}
+  .checklist{margin:6px 0 4px}
+  .check-item{display:flex;gap:11px;align-items:flex-start;padding:12px 13px;background:var(--card);border:1px solid var(--line);border-radius:13px;margin-bottom:8px;cursor:pointer;box-shadow:var(--shadow);transition:background .2s,border-color .2s}
+  .check-item input{flex:0 0 auto;width:18px;height:18px;margin:4px 0 0;accent-color:var(--green);cursor:pointer}
+  .check-item .check-text{flex:1;min-width:0;font-size:13.5px;line-height:1.75}
+  .check-item .check-text b{font-weight:600}
+  .check-item.done{background:#F1F5EF;border-color:#CFE0D3}
+  .check-item.done .check-text{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(102,115,107,.5)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--green);background:var(--green);color:#FFFDF8;border-radius:999px;padding:9px 15px;font-size:12.5px;text-decoration:none;cursor:pointer;letter-spacing:.02em}
+  .btn.ghost{background:transparent;color:var(--green)}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 15px;margin:10px 0;box-shadow:var(--shadow)}
+  summary{cursor:pointer;padding:13px 0;font-size:13.5px;font-weight:600;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋";font-size:15px;color:var(--terracotta);font-weight:400}
+  details[open] summary::after{content:"－"}
+  details[open] summary{border-bottom:1px dashed var(--line);margin-bottom:10px}
+  details .detail-body{padding:0 0 13px;font-size:13px;color:var(--muted);line-height:1.8}
+  details .detail-body b{color:var(--ink);font-weight:600}
+  .letter{background:linear-gradient(160deg,#173F34 0%,#24523F 100%);color:#F6EFDF;border-radius:20px;padding:24px 20px;margin:18px 0 6px;box-shadow:0 14px 34px rgba(23,63,52,.18)}
+  .letter .kicker{color:#E2B760}
+  .letter h2{color:#FFF9EA;font-size:clamp(22px,5.4vw,28px);margin-bottom:12px}
+  .letter p{font-size:14px;line-height:1.95;color:#E9DFCC;margin:0 0 10px}
+  .letter p:last-child{margin-bottom:0}
+  .letter strong{color:#F0C879}
+  .sign{margin-top:16px;padding-top:12px;border-top:1px solid rgba(240,200,121,.22);font-size:12px;color:#C7B896;letter-spacing:.06em}
+  .sources a{display:block;padding:7px 0;border-bottom:1px dashed var(--line);font-size:12.5px;text-decoration:none;color:var(--green-2);line-height:1.65}
+  .sources a:last-child{border-bottom:0}
+  .sources a span{color:var(--muted)}
+  .footer{padding:28px 18px 92px;text-align:center;color:var(--muted);font-size:11.5px;line-height:1.8}
+  .footer .rule{width:38px;height:1px;background:var(--gold);margin:0 auto 14px;opacity:.7}
+  .float{position:fixed;right:13px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:100;display:flex;flex-direction:column;gap:8px}
+  .float button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(229,220,203,.9);background:rgba(255,253,248,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--green);font-size:10.5px;line-height:1.2;box-shadow:0 6px 18px rgba(23,63,52,.14);cursor:pointer;padding:0}
+  .float button:active{transform:scale(.96)}
+  .toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,10px);background:#173F34;color:#FFFDF8;padding:9px 14px;border-radius:999px;font-size:12px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:130;white-space:nowrap}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  @media(min-width:768px){
+    .cover{padding:88px 32px 68px}
+    .cover-art{right:-30px;bottom:-90px;width:430px;height:430px;opacity:.55}
+    .section{padding:56px 0 10px}
+    .wrap{padding:0 24px}
+    .stats{grid-template-columns:repeat(4,1fr)}
+    .stat .value{font-size:27px}
+  }
+  @media(max-width:360px){
+    .stats{grid-template-columns:1fr}
+    .cover{padding-top:50px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .scroll-cue span{animation:none}
+    *{transition:none!important}
+  }
+  @media print{
+    .toc,.float,.progress,.scroll-cue,.toast{display:none!important}
+    body{background:#fff}
+    .cover{background:#173F34!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .section{break-inside:avoid;border-bottom:1px solid #ddd}
+    .card,.stat,.claim,details{box-shadow:none}
+    .footer{padding-bottom:20px}
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="cover" id="top">
+  <div class="cover-art" aria-hidden="true">
+    <svg viewBox="0 0 400 400" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="300" cy="96" r="62" fill="#F0C879" opacity=".28"/>
+      <circle cx="300" cy="96" r="86" stroke="#F0C879" stroke-opacity=".16"/>
+      <path d="M-10 330 L70 226 L124 286 L196 182 L258 262 L316 214 L372 270 L420 228 L420 420 L-10 420Z" fill="#F7F1E4" opacity=".07"/>
+      <path d="M-10 360 L54 300 L108 338 L168 272 L232 330 L300 282 L360 330 L420 296 L420 420 L-10 420Z" fill="#F7F1E4" opacity=".09"/>
+      <path d="M-10 388 L80 342 L148 378 L220 330 L286 370 L350 344 L420 380 L420 420 L-10 420Z" fill="#F7F1E4" opacity=".08"/>
+      <path d="M196 182 L186 196 L196 191 L204 199Z" fill="#F0C879" opacity=".35"/>
+      <path d="M54 118 l2.2 6.9 6.9 2.2 -6.9 2.2 -2.2 6.9 -2.2 -6.9 -6.9 -2.2 6.9 -2.2z" fill="#F0C879" opacity=".55"/>
+      <path d="M132 84 l1.5 4.7 4.7 1.5 -4.7 1.5 -1.5 4.7 -1.5 -4.7 -4.7 -1.5 4.7 -1.5z" fill="#F0C879" opacity=".35"/>
+    </svg>
+  </div>
+  <div class="cover-inner">
+    <div class="eyebrow"><span>写给 2026 级大一女生</span><span class="dot"></span><span>井冈山</span></div>
+    <h1>参军前，<br><span class="accent">先把这几笔账算清</span></h1>
+    <p class="lead">不是劝你别去，也不是劝你去。<br>先把时间、门槛、钱、学校安排看清楚，再决定。</p>
+    <div class="meta-row">
+      <span class="chip">更新 2026.12.30</span>
+      <span class="chip">职业本科 · 大一</span>
+      <span class="chip">先评估，不急着手术</span>
+    </div>
+    <div class="cover-note">家里人整理 · 只依据公开政策 · 供你参考</div>
+    <a class="scroll-cue" href="#verdict">往下看 <span>↓</span></a>
+  </div>
+</header>
+
+<nav class="toc" aria-label="页面目录">
+  <div class="toc-inner">
+    <a href="#verdict" class="active">结论</a>
+    <a href="#timeline">时间线</a>
+    <a href="#gates">门槛</a>
+    <a href="#surgery">手术</a>
+    <a href="#money">钱</a>
+    <a href="#school">学校</a>
+    <a href="#claims">教官说法</a>
+    <a href="#action">行动清单</a>
+    <a href="#letter">最后</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section class="section" id="verdict">
+    <div class="section-head">
+      <span class="num">01</span>
+      <div><p class="kicker">先看结论</p><h2>现在最该做的，不是预约手术</h2></div>
+    </div>
+    <div class="callout warning">
+      <span class="label">先按下暂停键</span>
+      <strong>先把手术预约和交费停一停。</strong>2027 年上半年女兵体检在 <strong>2 月前后</strong>，近视手术必须<strong>满 6 个月</strong>才能过体检，现在做根本赶不上。最早也要按 <strong>2027 年下半年</strong>或 <strong>2028 年上半年</strong>来规划。
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <h3>如果她真的想去</h3>
+        <p class="muted">先过<strong>高考相对分初选</strong>，再做<strong>正规眼科术前检查</strong>；目标定在 2027 年下半年或 2028 年上半年。女兵年龄 18—22 岁，大二、大三仍是窗口，不必抢这一两个月。</p>
+      </article>
+      <article class="card">
+        <h3>如果只是被说动</h3>
+        <p class="muted">先读书。毕业后再考虑军队文职、考公、教师，也可以；不要用 <strong>2 年时间 + 一台手术</strong>，去换一个还没想清楚的选择。参军值得尊重，但不必赶。</p>
+      </article>
+    </div>
+    <div class="callout green-box">
+      <span class="label">顺序很重要</span>
+      <strong>初选评估 → 术前检查 → 家庭算账 → 再决定手术。</strong>不是“先做完手术再说”。如果初选没把握，手术钱可能白花；如果医生说不适合激光，也不要硬做。
+    </div>
+    <p class="small">下面每一节，都可以单独看。所有数字都标了“公开口径/参考”，最终以 2027 年官方文件、学校武装部和征兵办答复为准。</p>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="section-head">
+      <span class="num">02</span>
+      <div><p class="kicker">时间线</p><h2>现在做手术，最早能赶上哪一季？</h2></div>
+    </div>
+    <div class="timeline">
+      <div class="t-item no">
+        <span class="t-badge">来不及 · 不建议</span>
+        <h3>2027 年上半年</h3>
+        <p>女兵报名 <b>1 月 1 日—2 月 16 日</b>，体检 <b>2 月前后</b>。现在手术到体检不满 2 个月，<b>不满足“满 6 个月”</b>，报了也过不了体检。不要为这一季赶手术。</p>
+      </div>
+      <div class="t-item maybe">
+        <span class="t-badge">可考虑 · 但要卡准时间</span>
+        <h3>2027 年下半年</h3>
+        <p>女兵报名 <b>7 月 1 日—8 月 10 日</b>，体检 <b>8 月前后</b>，9 月入伍。想走这一季，手术最迟要在 <b>2027 年 2 月初前</b>完成，<b>1 月更稳</b>；3 月以后才做，就只能看 2028 年上半年。入伍时大二上，复学后通常大二，<b>预计 2032 年本科毕业</b>。</p>
+      </div>
+      <div class="t-item">
+        <span class="t-badge">更稳 · 时间充裕</span>
+        <h3>2028 年上半年</h3>
+        <p>女兵报名 <b>2028 年 1 月 1 日—2 月 16 日</b>，体检 <b>2028 年 2 月前后</b>。手术要在 <b>2027 年 8 月前</b>完成，术后有更长时间恢复、复查。入伍时大二下，复学后仍约 <b>2032 年毕业</b>。</p>
+      </div>
+    </div>
+    <div class="callout gold-box">
+      <span class="label">年龄窗口</span>
+      女兵年龄 <strong>18—22 岁</strong>；上半年对全日制本专科毕业生可放宽到 23 岁。她 2026 级，2027、2028 年都还在范围内；但本科毕业后再当女兵，年龄会卡得很紧。<strong>大二、大三仍是窗口，但不要因为“怕超龄”就仓促手术。</strong>
+    </div>
+  </section>
+
+  <section class="section" id="gates">
+    <div class="section-head">
+      <span class="num">03</span>
+      <div><p class="kicker">门槛</p><h2>女兵的三道门槛：第一道不是视力</h2></div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="dot">1</div>
+        <div class="body">
+          <h3>初选：按高考相对分全省排序</h3>
+          <p>女兵报名截止后，系统按<strong>高考相对分</strong>排序，择优确定数倍于征集任务数的初选预征对象；<strong>没进初选，就不能进体检</strong>。江西每年分数线不同，不能拿外省或往年的线直接套。先拿她的高考分数、江西排名去问<strong>井冈山市征兵办或学校武装部</strong>。如果初选没把握，手术钱可能白花。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="dot">2</div>
+        <div class="body">
+          <h3>体检：视力只是其中一项</h3>
+          <p>女兵身高 <strong>≥158cm</strong>，BMI <strong>17—24</strong>；裸眼视力低于 <strong>4.5</strong> 不合格，矫正视力低于 4.8 或度数超过 600 度不合格；激光手术需<strong>术后满半年、无并发症、裸眼 4.8、眼底正常</strong>；<strong>ICL 晶体植入不认可</strong>；文身、瘢痕等也有标准。后面还有政考、役前教育、综合素质考评。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="dot">3</div>
+        <div class="body">
+          <h3>定兵：双合格 ≠ 一定能走</h3>
+          <p>名额有限，会按综合考评、身体素质、入伍意愿和部队需求定兵；女兵由省/市统一组织，不是学校或教官说了算。要有“体检政考都过了，最后没定上”的心理准备。</p>
+        </div>
+      </div>
+    </div>
+    <div class="callout green-box">
+      <span class="label">她的情况</span>
+      她是 2026 级<strong>职业本科在校生</strong>，学历在女兵在校生征集范围内；但女兵名额少、全省竞争，<strong>初选是最硬的一关</strong>。先过这一关，再谈手术和入伍。
+    </div>
+  </section>
+
+  <section class="section" id="surgery">
+    <div class="section-head">
+      <span class="num">04</span>
+      <div><p class="kicker">手术</p><h2>手术：能做 ≠ 该做</h2></div>
+    </div>
+    <div class="callout warning">
+      <span class="label">只认准分子激光类</span>
+      <strong>ICL 晶体植入征兵不认可。</strong>如果医生说她角膜薄、只能做 ICL，那她可能不适合走“手术 + 征兵”这条路，不要为了入伍硬做；也不要听信“包过”去选不适合的术式。
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="label">硬门槛</span><span class="value">≥6<span class="unit">个月</span></span><span class="note">手术当天到体检当天，差一天都不行</span></div>
+      <div class="stat"><span class="label">术后标准</span><span class="value">4.8<span class="unit">裸眼</span></span><span class="note">还要无并发症、眼底正常</span></div>
+      <div class="stat"><span class="label">费用参考</span><span class="value">1—2<span class="unit">万+</span></span><span class="note">自费；征兵不报销；学费补偿不覆盖</span></div>
+      <div class="stat"><span class="label">不是 100%</span><span class="value">有风险</span><span class="note">干眼、眩光、回退、感染、角膜并发症；高度近视眼底风险</span></div>
+    </div>
+    <h3>术前必须查清楚</h3>
+    <p class="muted">角膜厚度和形态、干眼、眼底、度数是否稳定、年龄等。去<strong>正规三甲医院眼科/屈光中心</strong>；不要教官推荐、不要中介、不要学校附近小诊所；不要为了赶体检选不适合的术式。<strong>术后视力也不一定稳定在 4.8 以上。</strong></p>
+    <div class="callout gold-box">
+      <span class="label">不要被“包过”带走</span>
+      <strong>征兵不收费，体检由征兵办统一组织。</strong>军训教官不是征兵办，不能决定体检、定兵和分配；不要交“包过费”，不要让他指定医院。手术是医疗行为，最终要她本人知情同意，家里人陪她听第二意见。
+    </div>
+  </section>
+
+  <section class="section" id="money">
+    <div class="section-head">
+      <span class="num">05</span>
+      <div><p class="kicker">钱和待遇</p><h2>先把“7000”放回它该在的位置</h2></div>
+    </div>
+    <div class="callout warning">
+      <span class="label">先纠正一个预期</span>
+      <strong>7000 元/月、双休、玩手机，不是大一义务兵的待遇。</strong>大一入伍前两年是<strong>义务兵</strong>：没有工资，只有津贴；7000 元是中士、文职等阶段的量级。不要把“军士/文职”的待遇，当成“大一入伍第一年”的收入。
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="label">义务兵津贴</span><span class="value">1100→1200<span class="unit">元/月</span></span><span class="note">内地公开口径；两年约 2.76 万；艰苦地区/特殊岗位另补</span></div>
+      <div class="stat"><span class="label">她学校学费</span><span class="value">25300<span class="unit">元/年</span></span><span class="note">2026 年本科学费参考，以她专业为准；住宿 1400—1800/年</span></div>
+      <div class="stat"><span class="label">学费资助上限</span><span class="value">20000<span class="unit">元/年</span></span><span class="note">补偿/减免上限；超出部分约 5300+/年自理</span></div>
+      <div class="stat"><span class="label">退役复学助学金</span><span class="value">3700<span class="unit">元/年</span></span><span class="note">全日制在校退役士兵本专科国家助学金</span></div>
+    </div>
+    <h3>还有这些钱，但别按最高标准算</h3>
+    <p class="muted"><strong>义务兵家庭优待金：</strong>由批准入伍地发。井冈山市政策中，在校大学生入伍家庭优待金在基础之上<strong>增发 10%</strong>；吉安吉州区 2026 年半年基数 9916 元（一年约 1.98 万，在校生增发 10% 后约 2.18 万/年，两年约 4.4 万），井冈山具体标准问当地。<br>
+    <strong>退役金：</strong>约 9000 元，另有地方一次性经济补助（各地不同）。<strong>大学生入伍奖励金：</strong>在校生标准通常低于毕业生，有的地方没有。<strong>学费补偿/减免：</strong>大一已缴按学校审核，复学后剩余学年减免，上限 2 万/年。<strong>养老/职业年金：</strong>转入个人账户，不是现金。</p>
+    <div class="callout green-box">
+      <span class="label">两年合计</span>
+      几万到十几万元不等，地方差异很大；<strong>不是“两年十几万”的统一数，更不是月薪 7000。</strong>手术 1—2 万+ 还要自费；如果家里经济紧，更不要仓促手术。
+    </div>
+    <details>
+      <summary>7000 元是怎么来的？军士、军官、文职分别是什么</summary>
+      <div class="detail-body">
+        <b>义务兵（前 2 年）：</b>供给制，领津贴，约 1100→1200 元/月，无工资。<br>
+        <b>军士：</b>义务兵满 2 年后，竞争选改；首次一般下士，下士约 5500—6500 元/月，中士约 7000—7500 元/月（2026 年公开口径，地区/军种/岗位有差异）。女兵选改名额、岗位有限；大一不能直招军士（直招军士只招毕业生）；毕业生直接选改中士，她不适用。<br>
+        <b>军官：</b>考军校或本科毕业后提干；大一未毕业不能按本科毕业生提干；女兵考军校名额少（2026 年全军生长军官约 0.3 万人，女兵只占很小一部分）。<br>
+        <b>军队文职：</b>不是现役，本科毕业可报，工资和“双休/手机”可能更像对方描述的；但那是文职，不是女兵，也不影响她现在的学业。2027 年军队文职招考女性身高一般不低于 155cm。
+      </div>
+    </details>
+    <div class="callout gold-box">
+      <span class="label">就业优先 / 免税的真相</span>
+      “就业优先”是<strong>退役后</strong>招聘优先、地方定向，不是月薪 7000；<strong>2 年义务兵不包分配</strong>，也不符合全国“服役满 5 年”的基层公务员定向。企业招用自主就业退役士兵的税收优惠是<strong>给企业的定额扣减</strong>（每人每年 6000 元、最高上浮 50%、3 年），不是给个人免税，也不保证高薪。
+    </div>
+  </section>
+
+  <section class="section" id="school">
+    <div class="section-head">
+      <span class="num">06</span>
+      <div><p class="kicker">学校安排</p><h2>保留学籍 ≠ 保留原班</h2></div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="dot">1</div>
+        <div class="body">
+          <h3>入伍前：办保留学籍</h3>
+          <p>她是在校生，办的是<strong>保留学籍</strong>（不是“保留入学资格”）。拿《入伍通知书》后向学校申请，保留至<strong>退役后 2 年</strong>；由学院、武装部、教务处学籍科等办理。同时申请学费补偿/贷款代偿。<strong>不要把“预定兵”当“已入伍”提前退课、退宿</strong>；如果役前教育或体检被淘汰，按学校流程恢复。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="dot">2</div>
+        <div class="body">
+          <h3>服役中：学籍保留，但不跟班</h3>
+          <p>学籍保留，但一般不能按在校生正常跟班修课，更不能默认“在部队线上修完”。保留好入伍通知书、退役证；与辅导员、学校武装部保持联系。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="dot">3</div>
+        <div class="body">
+          <h3>退役后：2 年内主动复学</h3>
+          <p>凭退役证等申请复学；通常按已修学分/入伍时年级<strong>编入低年级</strong>；已修学分承认；培养方案变化或转专业要补修；挂科要补考/重修；毕业按编入年级方案审核。允许适当延长修业年限。<strong>保留学籍逾期不办复学，可能被取消学籍。</strong></p>
+        </div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="label">预计毕业</span><span class="value">2032<span class="unit">年</span></span><span class="note">按 2026 级四年制、2027 秋/2028 春入伍、服役 2 年估算，晚约 2 年</span></div>
+      <div class="stat"><span class="label">复学编级</span><span class="value">低年级</span><span class="note">通常重新编班、重新申请宿舍；不是自动回原班/原宿舍</span></div>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <h3>转专业：是机会，不是自动</h3>
+        <p class="muted">经学校同意并履行程序可申请，优先开放师范类；但各校可能限“参军时大一/大二”、限同批次/同科类、看高考分数、要考核，<strong>艺术体育、特殊类型招生常有限制</strong>。转成后要补修，可能延毕。不是“想转就转”。</p>
+      </article>
+      <article class="card">
+        <h3>免修：要申请，体测另问</h3>
+        <p class="muted">可申请免修公共体育、军事技能、军事理论，直接获学分；成绩记“优秀/95 分/合格”各校不同。<strong>公共体育免修不等于国家体质健康测试免测</strong>，体测要单独问体育部。</p>
+      </article>
+      <article class="card">
+        <h3>保研：没有全国统一加分</h3>
+        <p class="muted">国家要求把服兵役情况纳入推免遴选指标体系，但没有全国统一“加 X 分”；有的学校加分，有的设退役单列，有的没有。复学后要和新年级一起竞争，前三年成绩、科研、竞赛可能断档。</p>
+      </article>
+      <article class="card">
+        <h3>考研：+10 分或专项，二选一</h3>
+        <p class="muted">初试加 10 分，或报“退役大学生士兵专项计划”，<strong>两者只能选一个</strong>；3 年窗口对在校生一般从<strong>完成本科后</strong>起算。2026 年专项计划 8598 人，2027 年以教育部通知为准；专项复试线可能高于也可能低于普通线，不是降分保证。</p>
+      </article>
+    </div>
+    <details>
+      <summary>就业与学校所在地：还有几件事要问清</summary>
+      <div class="detail-body">
+        <b>就业：</b>军龄算工龄，服役经历算基层工作经历；2 年义务兵<strong>不包分配</strong>，全国“服役满 5 年”的基层公务员定向她不符合；地方退役大学生士兵定向、教师单列、消防专项、军队文职优先可以关注，但要看当地公告。<br>
+        <b>应征地：</b>她可以在学校所在地（井冈山）或入学前户籍所在地应征。两边女兵初选竞争、名额、优待金可能不同，问两地征兵办，不要只看钱。<br>
+        <b>学校：</b>她读的是民办职业本科（江西软件职业技术大学井冈山校区，2024 年新设校区），学费约 2.53 万/年；找学校武装部/学生处/辅导员，也找井冈山市征兵办；不要只听军训教官。<br>
+        <b>档案/党团：</b>入伍、退役后按学校流程转接，具体问辅导员；复学后宿舍通常重新申请，可能安排到低年级宿舍。
+      </div>
+    </details>
+  </section>
+
+  <section class="section" id="claims">
+    <div class="section-head">
+      <span class="num">07</span>
+      <div><p class="kicker">教官说法核对</p><h2>哪些是真的，哪些“不是你这个阶段”</h2></div>
+    </div>
+    <div class="claim">
+      <p class="said"><b>他说：</b>“一个月 7000，还有 1000 生活/伙食补贴。”</p>
+      <p class="truth"><b>实际：</b>大一义务兵没有工资，津贴约 1100→1200 元/月；7000 是中士/文职等阶段；1000 可能是住房/伙食补助。要问清：<strong>第几年、什么身份、应发还是到手、含不含公积金/住房/伙食。</strong></p>
+    </div>
+    <div class="claim">
+      <p class="said"><b>他说：</b>“有双休，不训练的时候可以玩手机。”</p>
+      <p class="truth"><b>实际：</b>部队有休息日，但不是固定双休；训练、值班、战备、教育、公差随时有；手机有保密管理，通常集中保管、限时使用。文职/机关可能更规律，但<strong>文职不是现役义务兵</strong>；女兵通信/医疗也可能轮班。</p>
+    </div>
+    <div class="claim">
+      <p class="said"><b>他说：</b>“女生只去通信兵、医疗部、炊事班。”</p>
+      <p class="truth"><b>实际：</b>通信、卫生、勤务、保障是女兵常见岗位，但不是“只去”；也可能去高原、边防或作战部队，分配<strong>不能自选</strong>；炊事不是女兵专属。他说“好像/大概”，本身也只是猜测，不是承诺。</p>
+    </div>
+    <div class="claim">
+      <p class="said"><b>他说：</b>“就业优先，一个月 7000 不算吗？”</p>
+      <p class="truth"><b>实际：</b>“就业优先”是<strong>退役后</strong>招聘优先，不是工资；7000 是在部队当军士的工资；他把“在部队拿 7000”和“退役后就业优先”混成了一个好处。2 年义务兵不包分配，也不符合 5 年定向。</p>
+    </div>
+    <div class="claim">
+      <p class="said"><b>他说：</b>“退役的进公司，单位减税或者免税。”</p>
+      <p class="truth"><b>实际：</b>企业招用自主就业退役士兵，签 1 年以上合同并缴社保，3 年内按人数定额扣减增值税、城建税、教育费附加、地方教育附加和企业所得税；每人每年 6000 元，最高上浮 50%。这是<strong>给企业的优惠</strong>，不是给个人免税，也不保证高薪。</p>
+    </div>
+    <div class="claim">
+      <p class="said"><b>他说：</b>“做完手术就能走 / 包过 / 内部指标。”</p>
+      <p class="truth"><b>实际：</b>征兵不收费，体检由征兵办统一组织；军训教官不是征兵办，不能决定体检、定兵、分配；不要交“包过费”，不要让他指定医院。女兵还要先过初选，手术后还要体检、政考、役前教育、定兵。<strong>没有人能保证她走成。</strong></p>
+    </div>
+    <details>
+      <summary>可以直接问教官的 5 个问题</summary>
+      <div class="detail-body">
+        1. “我大一入伍，第一年是义务兵还是军士？每月到手多少？7000 是第几年、什么军衔？”<br>
+        2. “7000 是应发还是实发？含不含公积金、住房补贴、伙食费？1000 是什么名目？”<br>
+        3. “双休和手机是哪个单位、哪个岗位？女兵分配能保证通信/医疗/炊事吗？写在哪份文件里？”<br>
+        4. “就业优先是哪一级政策？2 年义务兵能报哪些定向岗位？有没有 5 年门槛？”<br>
+        5. “企业减税/免税是给企业还是给个人？依据哪个文件？能保证我进公司拿 7000 吗？”
+      </div>
+    </details>
+  </section>
+
+  <section class="section" id="action">
+    <div class="section-head">
+      <span class="num">08</span>
+      <div><p class="kicker">行动清单</p><h2>现在就能做的 6 件事</h2></div>
+    </div>
+    <p class="small">勾选只保存在她自己的手机浏览器里，不会上传。可以边看边打勾。</p>
+    <div class="checklist" id="checklist">
+      <label class="check-item"><input type="checkbox" data-key="pause"><span class="check-text"><b>先暂停手术预约/交费。</b>如果已交定金，问清退费；不要被“现在不做就赶不上”催着走。</span></label>
+      <label class="check-item"><input type="checkbox" data-key="eye"><span class="check-text"><b>去正规三甲眼科做术前检查。</b>问医生：适不适合激光？哪种？术后风险？如果只能 ICL，征兵不认。</span></label>
+      <label class="check-item"><input type="checkbox" data-key="selection"><span class="check-text"><b>去井冈山市征兵办/学校武装部：</b>拿高考分数、江西排名评估女兵初选；问往年线、名额、应征地、优待金。</span></label>
+      <label class="check-item"><input type="checkbox" data-key="school"><span class="check-text"><b>去学校教务处/资助中心：</b>问保留学籍、复学编级、转专业、学费补偿；确认 2032 年毕业和最长学习年限。</span></label>
+      <label class="check-item"><input type="checkbox" data-key="veteran"><span class="check-text"><b>找 1—2 位退伍女兵学姐聊真实体验：</b>训练、分配、考学、复学、后悔的地方。不要只听听教官。</span></label>
+      <label class="check-item"><input type="checkbox" data-key="family"><span class="check-text"><b>开一次家庭会议：</b>把时间、钱、风险和她的真实意愿摆出来。真想去，目标 2027 秋/2028 春；只是被说动，先读书。</span></label>
+    </div>
+    <div class="btn-row">
+      <button class="btn ghost" id="resetChecks" type="button">清空勾选</button>
+      <button class="btn" id="copyLink" type="button">复制本页链接</button>
+    </div>
+    <div class="callout gold-box" style="margin-top:18px">
+      <span class="label">最后提醒</span>
+      <strong>报名不要钱，但批准入伍后拒服兵役有后果：</strong>可能不得录用为公务员、国企事业单位人员，两年内不准出境或升学复学，纳入严重失信主体名单。不要抱着“先报个名、体检看看”的心态走流程；报名前想清楚。
+    </div>
+    <details>
+      <summary>问自己的 5 个问题</summary>
+      <div class="detail-body">
+        1. 我高考多少分、江西排名大概多少？女兵初选有把握吗？<br>
+        2. 我近视多少度、角膜厚度多少？正规医院医生怎么说？<br>
+        3. 我是真的想去部队，还是被教官说动、想逃离现在的学校？<br>
+        4. 我能接受 2032 年才本科毕业、复学后跟大二一起读吗？<br>
+        5. 如果初选没过、手术不达标、或者没定上兵，我能接受吗？<br><br>
+        如果答案大多是“不知道”，就先不要手术；先把这些问清楚，再决定。
+      </div>
+    </details>
+  </section>
+
+  <section class="section" id="letter">
+    <div class="letter">
+      <p class="kicker">最后想对你说</p>
+      <h2>参军值得尊重，但你不必用一台手术去证明什么</h2>
+      <p>你不是为了满足教官的期待，也不是为了一个“7000”的数字去参军。你的眼睛、你的两年、你的二十岁，都是你自己的。</p>
+      <p>如果看完你还是想去，家里支持你按正规流程走：先评估初选、先做术前检查、再决定手术；目标 2027 年下半年或 2028 年上半年，不赶这一两个月。</p>
+      <p>如果决定先读书，也没关系。把书读好，毕业后再考虑军队文职、考公、教师，同样可以走得稳。<strong>无论选哪条路，家里人都在你这边——前提是，你先看清了这条路。</strong></p>
+      <div class="sign">家里人 · 2026.12.30</div>
+    </div>
+  </section>
+
+  <section class="section" id="sources">
+    <div class="section-head">
+      <span class="num">09</span>
+      <div><p class="kicker">政策依据</p><h2>主要公开来源</h2></div>
+    </div>
+    <div class="sources">
+      <a href="https://www.gfbzb.gov.cn/yzbm/" target="_blank" rel="noopener">全国征兵网 · 2027 年义务兵征集 <span>（女兵报名时间、年龄、对象）</span></a>
+      <a href="https://www.gfbzb.gov.cn/zbbm/zcfg/byfg/tjbz.shtml" target="_blank" rel="noopener">全国征兵网 · 《应征公民体格检查标准》摘要 <span>（视力、身高、体重、手术等）</span></a>
+      <a href="https://www.gfbzb.gov.cn/zbbm/nvbzj/201508/20150807/1502572056.html" target="_blank" rel="noopener">全国征兵网 · 女兵网上初选审核办法 <span>（高考相对分）</span></a>
+      <a href="http://mp.weixin.qq.com/s?__biz=MzIwMTc1NDMwMA==&mid=2247518987&idx=3&sn=dd50056ccb249c1bed49c5c1b186be91" target="_blank" rel="noopener">江西软件职业技术大学 2026 招生简介 <span>（井冈山校区、学费参考）</span></a>
+      <a href="http://m.jgs.gov.cn/xxgk-show-10242345.html" target="_blank" rel="noopener">井冈山市退役军人事务局 2025 年部门预算 <span>（在校大学生优待金增发 10%）</span></a>
+      <a href="https://wenz.jxnews.com.cn/ms/viewpage/202604/view_515918.html" target="_blank" rel="noopener">吉安吉州区 2026 年优待金/奖励金问答 <span>（半年基数 9916 元等参考）</span></a>
+      <a href="http://mp.weixin.qq.com/s?__biz=Mzg3OTYxNTQwOA==&mid=2247749871&idx=1&sn=b53c94618a007a9ba93a0236dc09d869" target="_blank" rel="noopener">江西发布 · 2026 年下半年女兵初选结果 <span>（初选线每年不同）</span></a>
+      <a href="https://www.gov.cn/zhengce/zhengceku/202411/content_6984812.htm" target="_blank" rel="noopener">财政部等 · 财教〔2024〕188 号 <span>（学费补偿/减免本专科 2 万元/年）</span></a>
+      <a href="https://school.gxjy.sdei.edu.cn/sdwfvc/school/Notice/detail/222" target="_blank" rel="noopener">2026 年公开军士工资口径 <span>（下士/中士参考，非全国统一标准）</span></a>
+      <a href="https://www.gov.cn/zhengce/zhengceku/202308/content_6896456.htm" target="_blank" rel="noopener">财政部等 · 2023 年第 14 号公告 <span>（企业招用退役士兵税收扣减）</span></a>
+      <a href="https://www.gov.cn/zhengce/content/202606/content_7073788.htm" target="_blank" rel="noopener">《退役军人就业创业促进条例》 <span>（2026 年 8 月 1 日施行）</span></a>
+      <a href="https://gfjy.ahnews.com.cn/tt/202610/t20261014_372240.shtml" target="_blank" rel="noopener">2026 年军校招生政策解读 <span>（生长军官约 0.3 万人等）</span></a>
+    </div>
+    <p class="small" style="margin-top:16px">公开政策整理，更新于 2026 年 12 月 30 日。2027 年及以后，女兵名额、初选线、学费标准、学校细则都可能调整；最终以全国征兵网、学校武装部、井冈山市征兵办和学校教务/资助部门的最新答复为准。本页不构成医疗建议、法律意见或就业承诺；手术请以眼科医生面诊为准。</p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="rule"></div>
+  给妹妹 · 2026.12.30<br>
+  本页不收集任何个人信息；清单勾选仅保存在当前浏览器。
+</footer>
+
+<div class="float" aria-label="快捷操作">
+  <button type="button" id="floatCopy" aria-label="复制本页链接">复制<br>链接</button>
+  <button type="button" id="backTop" aria-label="回到顶部">回到<br>顶部</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var doc = document;
+  var progress = doc.getElementById('progress');
+  var tocLinks = Array.prototype.slice.call(doc.querySelectorAll('.toc a'));
+  var sections = tocLinks.map(function(a){ return doc.querySelector(a.getAttribute('href')); }).filter(Boolean);
+
+  function onScroll(){
+    var h = doc.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop / max) : 0;
+    progress.style.width = Math.min(100, Math.max(0, p * 100)) + '%';
+    var pos = h.scrollTop + 120;
+    var active = sections[0];
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) active = sec; });
+    tocLinks.forEach(function(a){
+      var on = active && a.getAttribute('href') === '#' + active.id;
+      a.classList.toggle('active', on);
+      if(on && a.scrollIntoView && window.innerWidth < 760){
+        var rect = a.getBoundingClientRect();
+        if(rect.left < 0 || rect.right > window.innerWidth){
+          a.scrollIntoView({behavior:'smooth', inline:'center', block:'nearest'});
+        }
+      }
+    });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){ ticking = true; requestAnimationFrame(function(){ onScroll(); ticking = false; }); }
+  }, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  var toast = doc.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，去粘贴给妹妹吧'); }, fallbackCopy);
+    } else { fallbackCopy(); }
+    function fallbackCopy(){
+      var ta = doc.createElement('textarea');
+      ta.value = url; ta.setAttribute('readonly','');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      doc.body.appendChild(ta); ta.select();
+      try { doc.execCommand('copy'); showToast('链接已复制，去粘贴给妹妹吧'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      doc.body.removeChild(ta);
+    }
+  }
+  doc.getElementById('copyLink').addEventListener('click', copyLink);
+  doc.getElementById('floatCopy').addEventListener('click', copyLink);
+  doc.getElementById('backTop').addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  var checks = Array.prototype.slice.call(doc.querySelectorAll('#checklist input[type="checkbox"]'));
+  var storageKey = 'jgs-enlist-checklist-v1';
+  function loadChecks(){
+    try {
+      var saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
+      checks.forEach(function(c){
+        if(saved[c.dataset.key]){ c.checked = true; c.closest('.check-item').classList.add('done'); }
+      });
+    } catch(e){}
+  }
+  checks.forEach(function(c){
+    c.addEventListener('change', function(){
+      c.closest('.check-item').classList.toggle('done', c.checked);
+      try {
+        var saved = {};
+        checks.forEach(function(x){ if(x.checked) saved[x.dataset.key] = true; });
+        localStorage.setItem(storageKey, JSON.stringify(saved));
+      } catch(e){}
+    });
+  });
+  loadChecks();
+  var reset = doc.getElementById('resetChecks');
+  if(reset){
+    reset.addEventListener('click', function(){
+      checks.forEach(function(c){ c.checked = false; c.closest('.check-item').classList.remove('done'); });
+      try { localStorage.removeItem(storageKey); } catch(e){}
+      showToast('已清空勾选');
+    });
+  }
+})();
+</script>
+</body>
+</html>
