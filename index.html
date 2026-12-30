@@ -576,13 +576,10 @@
 <footer class="footer">
   <div class="rule"></div>
   给妹妹 · 2026.12.30<br>
-  本页不收集任何个人信息；清单勾选仅保存在当前浏览器。
+  本页不收集任何个人信息；清单勾选仅保存在当前浏览器。<br>
+  <a href="#top" style="display:inline-block;margin-top:8px;color:var(--green-2);font-size:12px">回到顶部 ↑</a>
 </footer>
 
-<div class="float" aria-label="快捷操作">
-  <button type="button" id="floatCopy" aria-label="复制本页链接">复制<br>链接</button>
-  <button type="button" id="backTop" aria-label="回到顶部">回到<br>顶部</button>
-</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -642,8 +639,6 @@
     }
   }
   doc.getElementById('copyLink').addEventListener('click', copyLink);
-  doc.getElementById('floatCopy').addEventListener('click', copyLink);
-  doc.getElementById('backTop').addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
 
   var checks = Array.prototype.slice.call(doc.querySelectorAll('#checklist input[type="checkbox"]'));
   var storageKey = 'jgs-enlist-checklist-v1';
